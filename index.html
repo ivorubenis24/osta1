@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="lv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#103d2d">
+  <meta name="description" content="Juglas Osta — Pedāļu kajaku noma Juglā, Rīgā.">
+  <title>Juglas Osta | Pedāļu kajaku noma Juglā</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+   <a class="brand" href="#home" aria-label="Juglas Osta sākums">
+  <img class="brand-logo" src="Logo.jpg" alt="Juglas Osta">
+</a>
+
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Atvērt izvēlni" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" data-i18n="navHome">Sākums</a>
+      <a href="#kayaks" data-i18n="navKayaks">Kajaki</a>
+      <a href="#videos" data-i18n="navVideos">Video</a>
+      <a href="#how" data-i18n="navHow">Kā tas darbojas</a>
+      <a href="#location" data-i18n="navLocation">Atrašanās vieta</a>
+      <a href="#faq" data-i18n="navFaq">BUJ</a>
+    </nav>
+    <div class="header-actions">
+      <div class="language-switch" aria-label="Language">
+        <button class="lang active" data-lang="lv">LV</button><span>|</span><button class="lang" data-lang="en">EN</button>
+      </div>
+      <a class="button button-small booking-link" href="#booking" data-i18n="bookButton">▦ &nbsp; Rezervēt <span>→</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow hero-eyebrow" data-i18n="heroEyebrow">Atklāj citu Rīgu no ūdens</p>
+        <h1>Juglas Osta</h1>
+        <h2 data-i18n="heroTitle">Pedāļu kajaku noma Juglas kanālā</h2>
+        <p data-i18n="heroText">Vai nodarbojies ar makšķerēšanu, vai vienkārši nolēmis atpūsties un baudīt romantiku uz ūdens, šis ir lielisks veids kā to izdarīt 
+tepat Rīgas tuvumā.</p>
+        <a class="button button-light hero-cta booking-link" href="#booking" data-i18n="heroCta">▦ &nbsp; Rezervēt kajaku <span>→</span></a>
+      </div>
+      <div class="hero-caption" data-i18n="heroCaption">Pedāļu piedziņa · Pašapkalpošanās noma · Jugla, Rīga</div>
+    </section>
+
+    <section class="feature-strip" aria-label="Priekšrocības">
+  <!-- 1. Water -->
+  <div class="feature">
+    <span class="feature-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M2 9c2.5-2 4.5-2 7 0s4.5 2 7 0 4.5-2 6 0"/><path d="M2 15c2.5-2 4.5-2 7 0s4.5 2 7 0 4.5-2 6 0"/></svg>
+    </span>
+    <span data-i18n="feature1">Atpūta dabā<br>Juglā</span>
+  </div>
+
+  <!-- 2. Pedal drive -->
+  <div class="feature">
+    <span class="feature-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 12 8 6H5M12 12l4 6h3"/><path d="M12 6v2M12 16v2M6 12h2M16 12h2"/></svg>
+    </span>
+    <span data-i18n="feature2">Pedāļu piedziņa<br>bez airiem</span>
+  </div>
+
+  <!-- 3. 2 kayaks -->
+  <div class="feature">
+    <span class="feature-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M8 2C5.8 6.5 5.8 17.5 8 22c2.2-4.5 2.2-15.5 0-20Z"/><ellipse cx="8" cy="12" rx="1.1" ry="3.2"/><path d="M16 2c-2.2 4.5-2.2 15.5 0 20 2.2-4.5 2.2-15.5 0-20Z"/><ellipse cx="16" cy="12" rx="1.1" ry="3.2"/></svg>
+    </span>
+    <span data-i18n="feature3">Vienvietīgi un<br>divvietīgi kajaki</span>
+  </div>
+
+  <!-- 4. Heart -->
+  <div class="feature">
+    <span class="feature-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.7-7.5-10.2A4.3 4.3 0 0 1 12 7.1a4.3 4.3 0 0 1 7.5 3.2c0 5.5-7.5 10.2-7.5 10.2Z"/></svg>
+    </span>
+    <span data-i18n="feature4">Lieliski ģimenei<br>un draugiem</span>
+  </div>
+</section>
+
+
+    <section class="section kayaks-section" id="kayaks">
+      <div class="section-heading kayak-heading">
+        <p class="eyebrow" data-i18n="kayakEyebrow">Izvēlies savu braucienu</p>
+        <h2 data-i18n="kayakTitle">Mūsu kajaki</h2>
+        <p data-i18n="kayakIntro">Izvēlies sev piemērotāko pedāļu kajaku un dodies izbraucienā pa Juglas kanālu uz plašākiem ūdeņiem.</p>
+      </div>
+      <div class="kayak-grid">
+        <article class="kayak-card">
+          <div class="kayak-photo trout-photo" role="img" aria-label="Trout vienvietīgs pedāļu kajaks"></div>
+          <div class="kayak-info">
+            <div class="kayak-title-row"><div><span class="model-label">AMBER</span><h3>Trout</h3><p data-i18n="troutSub">Vienvietīgs · pedāļu piedziņa</p></div><span class="capacity">1 <span data-i18n="person">persona</span></span></div>
+            <div class="price-list">
+              <div><span data-i18n="oneHour">1 stunda</span><strong>20 €</strong></div>
+              <div><span data-i18n="twoHours">2 stundas</span><strong>30 €</strong></div>
+              <div><span data-i18n="fourHours">4 stundas</span><strong>50 €</strong></div>
+              <div><span data-i18n="eightHours">8 stundas</span><strong>70 €</strong></div>
+            </div>
+            <a class="text-link booking-link" href="#booking" data-i18n="chooseTrout">Rezervēt Trout <span>→</span></a>
+          </div>
+        </article>
+        <article class="kayak-card">
+          <div class="kayak-photo carp-photo" role="img" aria-label="Carp divvietīgs pedāļu kajaks"></div>
+          <div class="kayak-info">
+            <div class="kayak-title-row"><div><span class="model-label">AMBER</span><h3>Carp</h3><p data-i18n="carpSub">Divvietīgs tandēms · pedāļu piedziņa</p></div><span class="capacity">2 <span data-i18n="persons">personas</span></span></div>
+            <div class="price-list">
+              <div><span data-i18n="oneHour">1 stunda</span><strong>30 €</strong></div>
+              <div><span data-i18n="twoHours">2 stundas</span><strong>50 €</strong></div>
+              <div><span data-i18n="fourHours">4 stundas</span><strong>70 €</strong></div>
+              <div><span data-i18n="eightHours">8 stundas</span><strong>90 €</strong></div>
+            </div>
+            <a class="text-link booking-link" href="#booking" data-i18n="chooseCarp">Rezervēt Carp <span>→</span></a>
+          </div>
+        </article>
+      </div>
+      <p class="price-note" data-i18n="priceNote">Cenas norādītas par vienu kajaku, nevis par personu.</p>
+    </section>
+
+    <section class="section video-section" id="videos">
+      <div class="video-grid">
+        <article class="video-card">
+          <button class="video-thumb safety-thumb" data-video="safety" type="button" aria-label="Play safety video">
+            <span class="video-label"><span class="tiny-play">▶</span><span data-i18n="safetyVideo">Drošības video</span></span>
+            <span class="play-button">▶</span>
+            <span class="video-duration">▶ &nbsp; <span data-i18n="safetyDuration">Drošība uz ūdens</span></span>
+          </button>
+        </article>
+        <article class="video-card">
+          <button class="video-thumb use-thumb" data-video="howto" type="button" aria-label="Play kayak instruction video">
+            <span class="video-label"><span class="tiny-play">▶</span><span data-i18n="howVideo">Kā lietot kajakus</span></span>
+            <span class="play-button">▶</span>
+            <span class="video-duration">▶ &nbsp; <span data-i18n="howDuration">Pedāļu piedziņa un vadība</span></span>
+          </button>
+        </article>
+      </div>
+      <div class="video-note"><strong data-i18n="videoNoteTitle">Pirms došanās ūdenī</strong><span data-i18n="videoNoteText">Noskaties drošības un lietošanas instrukcijas, lai brauciens būtu patīkams un drošs.</span></div>
+    </section>
+
+    <section class="how-section" id="how">
+      <div class="how-intro"><p class="eyebrow" data-i18n="stepsEyebrow">Vienkārši un ērti</p><h2 data-i18n="stepsTitle">Kā tas darbojas?</h2><p data-i18n="stepsIntro">Kajaka noma ir pašapkalpošanās process — rezervē tiešsaistē un dodies ceļā.</p></div>
+      <div class="steps-grid">
+  <!-- 1. Phone QR code -->
+  <div class="step">
+    <span class="step-number">1</span>
+    <span class="step-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 6h2v2h-2zM13 6h1v1h-1zM10 10h1v2h-1zM13 9h2v2h-2zM12 13h2v1h-2z"/><path d="M11 18h2"/></svg>
+    </span>
+    <h3 data-i18n="step1Title">Rezervē tiešsaistē</h3>
+    <p data-i18n="step1Text">Izvēlies kajaka modeli un nomas ilgumu.</p>
+  </div>
+
+  <span class="step-arrow">›</span>
+
+  <!-- 2. Credit card -->
+  <div class="step">
+    <span class="step-number">2</span>
+    <span class="step-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4M14 15h3"/></svg>
+    </span>
+    <h3 data-i18n="step2Title">Veic apmaksu</h3>
+    <p data-i18n="step2Text">Droši apmaksā rezervāciju tiešsaistē.</p>
+  </div>
+
+  <span class="step-arrow">›</span>
+
+  <!-- 3. PIN in phone -->
+  <div class="step">
+    <span class="step-number">3</span>
+    <span class="step-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><rect x="8.5" y="7" width="7" height="4" rx="1"/><path d="M10 9h.01M12 9h.01M14 9h.01M11 18h2"/></svg>
+    </span>
+    <h3 data-i18n="step3Title">Saņem PIN kodu</h3>
+    <p data-i18n="step3Text">Saņem kodu sava kajaka nodalījuma atvēršanai.</p>
+  </div>
+
+  <span class="step-arrow">›</span>
+
+  <!-- 4. Unlocked lock -->
+  <div class="step">
+    <span class="step-number">4</span>
+    <span class="step-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.8-1.3"/><circle cx="12" cy="16" r="1"/></svg>
+    </span>
+    <h3 data-i18n="step4Title">Atver un dodies ceļā</h3>
+    <p data-i18n="step4Text">Ievadi PIN kodu, paņem kajaku un izbaudi braucienu.</p>
+  </div>
+</div>
+
+    </section>
+
+    <section class="section location-faq" id="location">
+      <div class="location-block">
+        <p class="eyebrow" data-i18n="locationEyebrow">Atrodi mūs</p><h2 data-i18n="locationTitle">Atrašanās vieta</h2>
+        <p class="address">Kanāla iela 39<br><span data-i18n="cityCountry">Rīga, Latvija</span></p>
+        <a class="button map-button" href="https://www.google.com/maps/search/?api=1&query=Kan%C4%81la+iela+39%2C+R%C4%ABga%2C+Latvija" target="_blank" rel="noopener" data-i18n="mapButton">Atvērt Google Maps ↗</a>
+        <p class="contact-line">✉ &nbsp;<a href="mailto:juglasosta@gmail.com">juglasosta@gmail.com</a></p>
+      </div>
+      <div class="map-frame"><iframe title="Juglas Osta atrašanās vieta kartē" src="https://www.google.com/maps?q=Kan%C4%81la%20iela%2039%2C%20R%C4%ABga%2C%20Latvija&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+      <div class="faq-block" id="faq">
+        <p class="eyebrow" data-i18n="faqEyebrow">Noderīga informācija</p><h2 data-i18n="faqTitle">BUJ</h2>
+        <div class="faq-list" id="faqList"></div>
+      </div>
+    </section>
+
+    <section class="booking-band" id="booking">
+      <div><p class="eyebrow" data-i18n="bookingEyebrow">Gatavs izbraucienam?</p><h2 data-i18n="bookingTitle">Izvēlies kajaku un rezervē savu laiku.</h2><p data-i18n="bookingText">Rezervācija un apmaksa notiek ārējā rezervācijas sistēmā.</p></div>
+      <div class="booking-action"><a class="button button-light booking-link" href="#" data-i18n="bookingCta">Rezervēt tagad →</a><small id="bookingHint" data-i18n="bookingHint">Tiešsaistes rezervācijas saite tiks pievienota.</small></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="footer-brand" href="#home" aria-label="Juglas Osta">
+  <img class="footer-logo" src="Logo.jpg" alt="Juglas Osta">
+  <em data-i18n="footerTag">Atklāj citu Rīgu no ūdens</em>
+</a>
+
+      <div class="footer-contact"><strong data-i18n="contactTitle">Sazinies ar mums</strong><a href="mailto:juglasosta@gmail.com">✉ &nbsp; juglasosta@gmail.com</a><span>⌖ &nbsp; Kanāla iela 39, Rīga</span></div>
+      <div class="footer-social"><strong data-i18n="followUs">Seko mums</strong><div><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Instagram">◎</a><a href="#" aria-label="YouTube">▶</a></div></div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> Juglas Osta</span><span data-i18n="rights">Visas tiesības aizsargātas.</span></div>
+  </footer>
+
+  <div class="video-modal" id="videoModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Instructional video">
+    <button class="modal-close" id="modalClose" aria-label="Close video">×</button>
+    <div class="video-modal-content" id="videoContainer"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
