@@ -19,6 +19,17 @@ const translations = {
       ["Cik ilgi var nomāt kajaku?","Kajakus iespējams nomāt uz 1, 2, 4 vai 8 stundām. Izvēlies pieejamo ilgumu rezervācijas sistēmā."],
       ["Kur atrodas Juglas Osta?","Mūsu adrese ir Kanāla iela 39, Rīga, Latvija. Atrašanās vietu vari atvērt Google Maps šīs lapas sadaļā “Atrašanās vieta”."]
     ]
+        navRoutes: "Kajaku maršruti",
+    routesEyebrow: "Izpēti Rīgu no ūdens",
+    routesTitle: "Kajaku maršruti",
+    routesIntro: "Aptuvenās sasniedzamības zonas mierīgā tempā (turp un atpakaļ), sākot no Juglas Ostas piestātnes (Kanāla iela 39).",
+    route1Label: "1 STUNDA · ~3–4 KM",
+    route1Title: "Juglas kanāls",
+    route1Desc: "Mierīgs, aizsargāts brauciens pa Juglas kanālu līdz Lielajam Baltezeram vai Brīvības gatves pārvadam.",
+    route2Label: "2–4 STUNDAS · ~7–15 KM",
+    route2Title: "Juglas ezers, Baltezers vai Ķīšezers",
+    route2Desc: "Izbrauciens uz plašākiem ūdeņiem Lielajā Baltezerā, Juglas ezerā gar niedrājiem, putnu vērošanas vietām vai Brīvdabas muzeja krastu, vai Ķīšezerā.",
+    
   },
   en: {
     brandTag:"Pedal kayak rental · Jugla",navHome:"Home",navKayaks:"Kayaks",navVideos:"Videos",navHow:"How it works",navLocation:"Location",navFaq:"FAQ",bookButton:"▦ &nbsp; Book rental",heroEyebrow:"Discover another Riga from the water",heroTitle:"Pedal kayak rental on the Jugla canal",heroText:"Whether you love fishing or simply want to relax and soak up some romance on the water, there’s no better way to spend your time—just minutes from Riga.",heroCta:"▦ &nbsp; Book your kayak",heroCaption:"Pedal drive · Self-service rental · Jugla, Riga",feature1:"Enjoy nature<br>in Jugla",feature2:"Pedal drive<br>no paddles",feature3:"Single and<br>tandem kayaks",feature4:"Great for family<br>and friends",kayakEyebrow:"Choose your ride",kayakTitle:"Our kayaks",kayakIntro:"Choose your ideal pedal kayak and cruise along the Jugla Canal to wider waters.",troutSub:"Single-seater · pedal drive",carpSub:"Two-seater tandem · pedal drive",person:"person",persons:"people",oneHour:"1 hour",twoHours:"2 hours",fourHours:"4 hours",eightHours:"8 hours",chooseTrout:"Book Trout",chooseCarp:"Book Carp",priceNote:"Prices are per kayak, not per person.",safetyVideo:"Safety video",safetyDuration:"Stay safe on the water",howVideo:"How to use the kayaks",howDuration:"Pedal drive and steering",videoNoteTitle:"Before heading out",videoNoteText:"Watch the safety and operating instructions to help make your trip safe and enjoyable.",stepsEyebrow:"Simple and convenient",stepsTitle:"How does it work?",stepsIntro:"Kayak rental is self-service — book online and get ready to go.",step1Title:"Book online",step1Text:"Choose your kayak model and rental duration.",step2Title:"Make payment",step2Text:"Pay securely for your booking online.",step3Title:"Receive your PIN",step3Text:"Get the code to open your kayak compartment.",step4Title:"Unlock and go",step4Text:"Enter your PIN, collect your kayak and enjoy your trip.",locationEyebrow:"Find us",locationTitle:"Location",cityCountry:"Riga, Latvia",mapButton:"Open Google Maps ↗",faqEyebrow:"Useful information",faqTitle:"Frequently asked questions",bookingEyebrow:"Ready for a trip?",bookingTitle:"Choose your kayak and book your time.",bookingText:"Bookings and payments are handled by an external booking system.",bookingCta:"Book now →",bookingHint:"The online booking link will be added here.",footerTag:"Discover another Riga from the water",contactTitle:"Contact us",followUs:"Follow us",rights:"All rights reserved.",videoUnavailable:"Video coming soon",videoUnavailableText:"The instructional video link has not been added yet. Please review the safety rules before going on the water.",bookingMissing:"The booking link has not been added yet. Contact us at juglasosta@gmail.com",
@@ -33,6 +44,16 @@ const translations = {
       ["How long can I rent a kayak for?","Kayaks are available for 1, 2, 4 or 8 hours. Choose an available duration in the booking system."],
       ["Where is Juglas Osta located?","Our address is Kanāla iela 39, Riga, Latvia. Open the Location section on this page to view us on Google Maps."]
     ]
+     navRoutes: "Kayak Routes",
+    routesEyebrow: "Explore Riga from the water",
+    routesTitle: "Kayak Routes",
+    routesIntro: "Approximate reach zones at a relaxed pace (round trip), starting from the Juglas Osta dock (Kanāla iela 39).",
+    route1Label: "1 HOUR · ~3–4 KM",
+    route1Title: "Jugla Canal",
+    route1Desc: "A calm, sheltered ride along the Jugla Canal toward Lake Lielais Baltezers or the Brīvības gatve overpass.",
+    route2Label: "2–4 HOURS · ~7–15 KM",
+    route2Title: "Lake Jugla, Baltezers, or Ķīšezers",
+    route2Desc: "Venture into wider waters on Lake Lielais Baltezers, Lake Jugla
   }
 };
 
